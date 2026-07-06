@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ul{
+    display: flex;
+    
+}
+ul li{
+    list-style: none;
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+ul li:hover{
+    background-color: aquamarine;
+}
+ul li a{
+    text-decoration: none;
+    color: blueviolet;
+}
+
+.banner{
+    display: flex;
+    background-color: beige;
+    padding: 20px;
+     align-items: center; /*center item vertically */
+}
+.hero-details{
+    flex: 1;
+    text-align: center;
+    gap: 20px;
+
+}
+.pic-container{
+    flex: 1;
+}
+.pic-container img{
+    width: 100%;
+    height: auto;
+}
