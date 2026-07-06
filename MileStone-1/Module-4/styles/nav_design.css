@@ -1,0 +1,21 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ul{
+    display: flex;
+    
+}
+ul li{
+    list-style: none;
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+ul li:hover{
+    background-color: aquamarine;
+}
+ul li a{
+    text-decoration: none;
+    color: blueviolet;
+}
