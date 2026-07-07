@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* navigation bar design */
+nav{
+    display: flex;
+    flex-direction: row;
+    /* max-width: 600px; */
+    margin: auto;
+    padding: 30px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+}
+
+nav ul li{
+    list-style: none;
+    margin-right: 10px;
+    font-size: 20px;
+    font-family: 'Open Sans', 'Times New Roman';
+    font-weight: 400;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    cursor: pointer;
+    
+}
+.left h2{
+    font-size: 45px;
+    font-family: 'Open Sans', 'Times New Roman';
+    font-weight: 800;
+}
+.left h2 span{
+    color: #fd6e0a;
+}
+nav button{
+    width: 100px;
+    height: 40px;
+    background-color: #fd6e0a;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
